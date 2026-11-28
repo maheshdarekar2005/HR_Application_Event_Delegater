@@ -203,6 +203,6 @@ This project demonstrates how C# abstraction, inheritance, encapsulation, runtim
 
 ## Author
 
-**Tejas Paigude**
+**Mahesh Darekar**
 
 C-DAC PGCP-AC practical project | C# and .NET
